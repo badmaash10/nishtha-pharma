@@ -3,207 +3,293 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nishtha Pharma — Civil Lines, Unnao</title>
-<meta name="claude:search" content="A one-page website for a retail pharmacy, showing the store details, drug licence numbers and registered pharmacist. Visitors can search and page through a priced list of medicines filtered by tablets, capsules, syrups, injections and sachets. Green and white design, similar to a medical store profile or licence display page.">
+<title>Nishtha Pharma | Civil Lines, Unnao</title>
+<meta name="claude:search" content="A one-page website for a licensed retail pharmacy in Unnao, with a hero licence card, store details, the registered pharmacist and a searchable, filterable list of medicines with prices. Deep green and white clinical design with a sticky top bar. Similar to a medical store profile or chemist shop website.">
+<meta name="description" content="Nishtha Pharma, licensed retail pharmacy at Nishtha Hospital, Civil Lines, Unnao, Uttar Pradesh. Store details, registered pharmacist and medicine list.">
+<meta name="theme-color" content="#0b2e27">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --ink:#0b2a22; --muted:#56706a; --line:#d9ebe5;
-    --brand:#0a7a5a; --brand-dk:#075c44; --brand-xdk:#053b2d;
-    --tint:#e6f5ef; --bg:#eef7f3; --card:#fff; --accent:#f2b134;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  [hidden]{display:none!important}
-  .row:has(+ .row[hidden]){border-bottom:0}
-  body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.45;-webkit-font-smoothing:antialiased}
-  .mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;letter-spacing:.02em}
-
-  header{background:linear-gradient(120deg,var(--brand-xdk) 0%,var(--brand-dk) 55%,var(--brand) 100%);color:#fff;border-bottom:5px solid var(--accent)}
-  .hwrap{max-width:1100px;margin:0 auto;padding:26px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  .brand{display:flex;align-items:center;gap:14px}
-  .logo{width:52px;height:52px;border-radius:14px;background:#fff;display:grid;place-items:center;flex:none;box-shadow:0 4px 14px rgba(0,0,0,.18)}
-  .logo svg{width:30px;height:30px}
-  h1{font-size:clamp(22px,4.2vw,32px);font-weight:800;letter-spacing:.04em;text-transform:uppercase}
-  .sub{opacity:.85;font-size:14.5px;margin-top:2px}
-  .call{display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--brand-xdk);text-decoration:none;font-weight:700;padding:11px 18px;border-radius:10px;border:2px solid rgba(255,255,255,.6);box-shadow:0 4px 14px rgba(0,0,0,.15)}
-  .call:hover{background:var(--tint)}
-
-  main{max-width:1100px;margin:0 auto;padding:22px 16px 40px}
-  .grid{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;align-items:start}
-  @media (max-width:860px){.grid{grid-template-columns:1fr}}
-
-  section.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(7,92,68,.06)}
-  .card + .card{margin-top:20px}
-  .card h2{background:var(--brand);color:#fff;font-size:16px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:14px 20px}
-  .body{padding:6px 20px 10px}
-  .row{padding:14px 0;border-bottom:1px solid var(--line)}
-  .row:last-child{border-bottom:0}
-  .lbl{font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--brand);margin-bottom:4px}
-  .val{font-size:16px;font-weight:600}
-  .val a{color:var(--brand);text-decoration:none}
-  .lic{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-top:6px}
-  .lic:first-of-type{margin-top:0}
-  .tag{font-size:12px;font-weight:700;background:var(--tint);color:var(--brand-dk);border:1px solid #bfe3d4;border-radius:6px;padding:3px 8px}
-  .lic .mono{font-size:15.5px;font-weight:600}
-  .note{font-size:13px;color:var(--muted);font-weight:500}
-  .sched{font-size:12.5px;color:var(--muted);font-weight:500;display:block;margin-top:2px;padding-left:2px}
-
-  .ph{display:flex;gap:18px;padding:18px 20px}
-  .ph img{width:118px;height:108px;object-fit:cover;border-radius:10px;border:3px solid var(--tint);outline:1px solid #bfe3d4;flex:none}
-  .ph .rows{flex:1;min-width:0}
-  .ph .row{padding:8px 0}
-  .ph .row:first-child{padding-top:0}
-  @media (max-width:420px){.ph{flex-direction:column}.ph img{width:132px;height:120px}}
-
-  .badge{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--brand-dk);background:var(--tint);border-radius:999px;padding:4px 10px}
-
-  /* medicines */
-  .meds{margin-top:20px}
-  .tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--line)}
-  .tools label{font-size:14px;color:var(--muted);font-weight:600;display:flex;align-items:center;gap:8px}
-  select,input[type=search]{font:inherit;font-size:14px;border:1px solid #c7ded5;border-radius:8px;padding:8px 10px;background:#fff;color:var(--ink)}
-  input[type=search]{min-width:220px}
-  select:focus,input:focus{outline:2px solid var(--brand);outline-offset:1px}
-  .chips{display:flex;gap:6px;flex-wrap:wrap}
-  .chip{font:inherit;font-size:13px;font-weight:600;border:1px solid #c7ded5;background:#fff;color:var(--brand-dk);border-radius:999px;padding:6px 12px;cursor:pointer}
-  .chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
-  .tablewrap{overflow-x:auto}
-  table{width:100%;border-collapse:collapse;font-size:15px}
-  th{text-align:left;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--brand-dk);background:var(--tint);padding:11px 20px;border-bottom:1px solid var(--line)}
-  td{padding:11px 20px;border-bottom:1px solid var(--line)}
-  tbody tr:nth-child(even){background:#f8fcfa}
-  tbody tr:hover{background:var(--tint)}
-  td.n{color:var(--muted);width:56px}
-  td.f{color:var(--muted);font-size:13.5px}
-  .r{text-align:right;white-space:nowrap}
-  td.r{font-weight:600}
-  .pager{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 20px;font-size:14px;color:var(--muted)}
-  .pager button{font:inherit;font-weight:600;font-size:14px;border:1px solid var(--brand);background:#fff;color:var(--brand);border-radius:8px;padding:8px 16px;cursor:pointer}
-  .pager button:hover:not(:disabled){background:var(--brand);color:#fff}
-  .pager button:disabled{opacity:.4;cursor:default}
-  @media (max-width:600px){th:nth-child(3),td.f{display:none}th,td{padding:10px 12px}td.n{width:36px}table{font-size:14px}input[type=search]{min-width:0;width:100%}.tools>div:last-child{width:100%}}
-  .empty{padding:28px 20px;text-align:center;color:var(--muted)}
-
-  footer{background:var(--brand-xdk);color:#d5ece3;text-align:center;font-size:13.5px;padding:22px 16px;line-height:1.6}
-  footer b{color:#fff}
+:root{color-scheme:light;--ink:#0d1f1b;--soft:#4b5f59;--faint:#8a9b96;--line:#e3ebe8;--bg:#f5f8f7;--card:#fff;--deep:#0b2e27;--deep2:#114237;--brand:#0f6b55;--mint:#e7f3ee;--glow:#3ddc97}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:clip}
+.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<header>
-  <div class="hwrap">
-    <div class="brand">
-      <div class="logo" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="20" rx="1.5" fill="#0a7a5a"/><rect x="2" y="9" width="20" height="6" rx="1.5" fill="#0a7a5a"/></svg>
-      </div>
-      <div>
-        <h1>Nishtha Pharma</h1>
-        <p class="sub">Civil Lines, Unnao, Uttar Pradesh</p>
-      </div>
-    </div>
-    <a class="call" id="callTop" href="#" hidden>☎ <span></span></a>
+<style>
+.bar{position:sticky;top:0;z-index:20;background:rgba(11,46,39,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.mark{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff;font-weight:800;font-size:17px;letter-spacing:-.01em}
+.cross{width:34px;height:34px;border-radius:10px;background:var(--glow);display:grid;place-items:center;flex:none}
+.cross svg{width:18px;height:18px}
+.nav{display:flex;gap:4px}
+.nav a{color:rgba(255,255,255,.78);text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:8px}
+.nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.callb{display:inline-flex;align-items:center;gap:8px;background:var(--glow);color:var(--deep);font-weight:700;font-size:14px;text-decoration:none;padding:9px 16px;border-radius:999px}
+@media (max-width:760px){.nav{display:none}}
+</style>
+<header class="bar">
+  <div class="wrap">
+    <a class="mark" href="#top"><span class="cross" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z" fill="#0b2e27"/></svg></span>Nishtha Pharma</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#store">Store</a><a href="#pharmacist">Pharmacist</a><a href="#medicines">Medicines</a>
+    </nav>
+    <a class="callb" id="callTop" href="#" hidden><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span></span></a>
   </div>
 </header>
 
-<main>
-  <div class="grid">
+<style>
+.hero{background:radial-gradient(1200px 500px at 85% -10%,#1a5a4a 0%,transparent 60%),linear-gradient(160deg,var(--deep) 0%,#0a2620 100%);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(180deg,#000 30%,transparent 95%);-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent 95%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center;padding-top:64px;padding-bottom:72px}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#c9efe0;background:rgba(61,220,151,.12);border:1px solid rgba(61,220,151,.28);padding:6px 12px;border-radius:999px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--glow);box-shadow:0 0 0 4px rgba(61,220,151,.18)}
+.hero h1{font-size:clamp(38px,6.4vw,64px);line-height:1.02;font-weight:800;letter-spacing:-.035em;margin:20px 0 16px}
+.lead{font-size:clamp(16px,2vw,18.5px);color:rgba(255,255,255,.74);max-width:34em}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin-top:36px;background:rgba(255,255,255,.1);border-radius:14px;overflow:hidden;max-width:560px}
+.facts div{background:rgba(11,46,39,.85);padding:16px 18px}
+.facts b{display:block;font-size:22px;font-weight:800;letter-spacing:-.02em;color:#fff}
+.facts span{font-size:13px;color:rgba(255,255,255,.6)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px;min-height:48px}
+.btn.p{background:#fff;color:var(--deep)}
+.btn.p:hover{background:var(--mint)}
+.btn.g{color:#fff;border:1px solid rgba(255,255,255,.25)}
+.btn.g:hover{background:rgba(255,255,255,.06)}
+
+/* licence card */
+.lc{position:relative;overflow:hidden;background:linear-gradient(150deg,#ffffff 0%,#eef7f3 100%);color:var(--ink);border-radius:22px;padding:26px 26px 22px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.4) inset;transform:rotate(1.2deg)}
+.lc::after{content:"";position:absolute;right:-30px;bottom:-30px;width:160px;height:160px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 2h6v7h7v6h-7v7H9v-7H2V9h7z' fill='%230f6b55' opacity='.07'/%3E%3C/svg%3E") no-repeat center/contain;pointer-events:none}
+.lc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding-bottom:16px;border-bottom:1px dashed #cfe0d9}
+.lc-k{font-size:12px;font-weight:700;color:var(--brand)}
+.lc-t{font-size:19px;font-weight:800;letter-spacing:-.015em;margin-top:2px}
+.seal{width:46px;height:46px;border-radius:50%;border:2px solid var(--brand);display:grid;place-items:center;color:var(--brand);flex:none}
+.lc-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.lc-row:last-of-type{border-bottom:0}
+.lc-row .l{font-size:13px;color:var(--soft);font-weight:500}
+.lc-row .v{font-size:15px;font-weight:600;text-align:right}
+.lc-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:8px;padding-top:14px;border-top:1px dashed #cfe0d9;font-size:12.5px;color:var(--soft)}
+.ok{display:inline-flex;align-items:center;gap:6px;color:var(--brand);font-weight:700}
+@media (max-width:880px){.hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:44px;padding-bottom:56px}.lc{transform:none}}
+@media (max-width:480px){.facts b{font-size:19px}.facts div{padding:13px 12px}.lc{padding:22px 18px 18px}.lc-row{flex-direction:column;gap:2px}.lc-row .v{text-align:left}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
     <div>
-      <section class="card" aria-labelledby="h-store">
-        <h2 id="h-store">Medical Store Details</h2>
-        <div class="body">
-          <div class="row"><div class="lbl">Firm Name</div><div class="val">Nishtha Pharma</div></div>
-          <div class="row"><div class="lbl">Proprietor / Licensee</div><div class="val">Shruti Verma <span class="note">(Proprietary)</span></div></div>
-          <div class="row">
-            <div class="lbl">Drug Licence No.</div>
-            <div class="lic"><span class="tag">Form 20</span><span class="mono">RLF20UP2025026261</span></div>
-            <span class="sched">Drugs other than Schedules C, C(1) and X</span>
-            <div class="lic" style="margin-top:10px"><span class="tag">Form 21</span><span class="mono">RLF21UP2025026199</span></div>
-            <span class="sched">Schedule C and C(1) drugs, excluding Schedule X</span>
-          </div>
-          <div class="row"><div class="lbl">Licence Validity</div><div class="val">20 Nov 2025 – 19 Nov 2030</div></div>
-          <div class="row"><div class="lbl">File No. / Site ID</div><div class="val mono" style="font-size:15px">UP/RL/F19/2025/38419 &nbsp;·&nbsp; UP0096175</div></div>
-          <div class="row"><div class="lbl">Licensing Authority</div><div class="val">Food Safety &amp; Drug Administration, Lucknow Division, Uttar Pradesh</div></div>
-          <div class="row"><div class="lbl">Premises Address</div><div class="val">Ground Floor, Bhumi No. 4181 MI, Nishtha Hospital, Moh. Civil Lines, Post &amp; Tehsil Unnao, District Unnao, Uttar Pradesh – 209801</div></div>
-          <div class="row" id="contactRow" hidden><div class="lbl">Contact Number</div><div class="val"><a id="callRow" href="#"></a></div></div>
-        </div>
-      </section>
-    </div>
-
-    <div>
-      <section class="card" aria-labelledby="h-ph">
-        <h2 id="h-ph">Registered Pharmacist</h2>
-        <div class="ph">
-          <img src="data:image/jpeg;base64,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" alt="Registered Pharmacist Mrs. Varsha Singh">
-          <div class="rows">
-            <div class="row"><div class="lbl">Pharmacist Name</div><div class="val">Mrs. Varsha Singh</div></div>
-            <div class="row"><div class="lbl">UP Pharmacy Council Reg. No.</div><div class="val mono" style="font-size:15px">REG/181022/0040081</div></div>
-            <div class="row"><div class="lbl">Qualification</div><div class="val">B. Pharma</div></div>
-            <div class="row"><div class="lbl">Registration Valid Till</div><div class="val">31 Dec 2028</div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="card" aria-labelledby="h-hrs">
-        <h2 id="h-hrs">At a Glance</h2>
-        <div class="body">
-          <div class="row"><div class="lbl">Located At</div><div class="val">Nishtha Hospital premises, Civil Lines, Unnao</div></div>
-          <div class="row"><div class="lbl">Licensed To Sell</div><div class="val" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:2px"><span class="badge">✓ General drugs</span><span class="badge">✓ Schedule C &amp; C(1)</span></div></div>
-          <div class="row"><div class="lbl">Medicines Listed</div><div class="val" id="countTxt">—</div></div>
-        </div>
-      </section>
-    </div>
-  </div>
-
-  <section class="card meds" aria-labelledby="h-meds">
-    <h2 id="h-meds">Medicine Details</h2>
-    <div class="tools">
-      <div class="chips" role="group" aria-label="Filter by form" id="chips"></div>
-      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
-        <input type="search" id="q" placeholder="Search medicine…" aria-label="Search medicine">
-        <label>Show:
-          <select id="per">
-            <option value="25">25</option>
-            <option value="50" selected>50</option>
-            <option value="100">100</option>
-            <option value="all">All</option>
-          </select>
-        </label>
+      <span class="pill"><span class="dot"></span>Licensed retail pharmacy</span>
+      <h1>Nishtha Pharma</h1>
+      <p class="lead">Your trusted chemist inside Nishtha Hospital, Civil Lines, Unnao. Medicines dispensed under a registered pharmacist, from a store licensed by the Food Safety and Drug Administration, Uttar Pradesh.</p>
+      <div class="facts">
+        <div><b>2030</b><span>Licence valid till</span></div>
+        <div><b>B. Pharma</b><span>Pharmacist in charge</span></div>
+        <div><b id="countBig">89</b><span>Medicines listed</span></div>
+      </div>
+      <div class="cta">
+        <a class="btn p" href="#medicines">Browse medicines</a>
+        <a class="btn g" href="#store">Store details</a>
       </div>
     </div>
-    <div class="tablewrap">
-      <table>
-        <thead><tr><th>#</th><th>Item Name</th><th>Form</th><th class="r">Price</th></tr></thead>
+
+    <div class="lc" aria-label="Drug licence summary">
+      <div class="lc-top">
+        <div><div class="lc-k">Drug licence</div><div class="lc-t">Form 20 &amp; Form 21</div></div>
+        <div class="seal" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+      </div>
+      <div class="lc-row"><span class="l">Form 20</span><span class="v mono">RLF20UP2025026261</span></div>
+      <div class="lc-row"><span class="l">Form 21</span><span class="v mono">RLF21UP2025026199</span></div>
+      <div class="lc-row"><span class="l">Valid</span><span class="v">20 Nov 2025 to 19 Nov 2030</span></div>
+      <div class="lc-row"><span class="l">Proprietor</span><span class="v">Shruti Verma</span></div>
+      <div class="lc-foot"><span class="ok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Active</span><span>FSDA, Lucknow Division</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{padding:72px 0 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.kick{font-size:13px;font-weight:700;color:var(--brand);margin-bottom:6px}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.1;font-weight:800;letter-spacing:-.03em}
+.sub{color:var(--soft);font-size:16px;max-width:36em}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 1px 2px rgba(13,31,27,.04),0 12px 32px -18px rgba(13,31,27,.18)}
+.dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.dl div{padding:22px 26px;border-bottom:1px solid var(--line)}
+.dl div:nth-child(odd){border-right:1px solid var(--line)}
+.dl div.full{grid-column:1/-1;border-right:0}
+.dl div:last-child{border-bottom:0}
+.dl dt{font-size:13px;font-weight:600;color:var(--soft);margin-bottom:5px;display:flex;align-items:center;gap:8px}
+.dl dt svg{color:var(--brand);flex:none}
+.dl dd{font-size:16.5px;font-weight:600;line-height:1.45}
+.dl dd small{display:block;font-size:13.5px;font-weight:500;color:var(--soft);margin-top:3px}
+.dl dd a{color:var(--brand);text-decoration:none}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--brand);background:var(--mint);border-radius:6px;padding:2px 8px;margin-right:8px;vertical-align:2px}
+@media (max-width:700px){.dl{grid-template-columns:1fr}.dl div{border-right:0!important;padding:18px 20px}}
+</style>
+<section class="sec" id="store">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="kick">Store</div><h2>Medical store details</h2></div>
+      <p class="sub">As recorded on the retail drug licences issued on 20 November 2025.</p>
+    </div>
+    <dl class="panel dl">
+      <div><dt>Firm name</dt><dd>Nishtha Pharma</dd></div>
+      <div><dt>Proprietor / licensee</dt><dd>Shruti Verma<small>Proprietorship</small></dd></div>
+      <div><dt>Drug licence, Form 20</dt><dd class="mono">RLF20UP2025026261<small style="font-family:'Plus Jakarta Sans',sans-serif">Drugs other than Schedules C, C(1) and X</small></dd></div>
+      <div><dt>Drug licence, Form 21</dt><dd class="mono">RLF21UP2025026199<small style="font-family:'Plus Jakarta Sans',sans-serif">Schedule C and C(1) drugs, excluding Schedule X</small></dd></div>
+      <div><dt>Licence validity</dt><dd>20 Nov 2025 to 19 Nov 2030</dd></div>
+      <div><dt>File no. / Site ID</dt><dd class="mono">UP/RL/F19/2025/38419<small style="font-family:'IBM Plex Mono',monospace">UP0096175</small></dd></div>
+      <div class="full"><dt>Licensing authority</dt><dd>Food Safety and Drug Administration, Lucknow Division, Uttar Pradesh</dd></div>
+      <div class="full" id="addrRow"><dt>Premises address</dt><dd>Ground Floor, Bhumi No. 4181 MI, Nishtha Hospital, Moh. Civil Lines, Post and Tehsil Unnao, District Unnao, Uttar Pradesh 209801</dd></div>
+      <div class="full" id="contactRow" hidden><dt>Contact number</dt><dd><a id="callRow" href="#"></a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<style>
+.ph{display:grid;grid-template-columns:auto minmax(0,1fr);gap:32px;padding:28px;align-items:center}
+.ph-img{position:relative}
+.ph-img img{width:168px;height:168px;object-fit:cover;object-position:50% 30%;border-radius:20px;display:block;background:var(--mint)}
+.ph-img .chk{position:absolute;right:-8px;bottom:-8px;width:36px;height:36px;border-radius:50%;background:var(--brand);border:4px solid #fff;display:grid;place-items:center;color:#fff}
+.ph h3{font-size:clamp(24px,3vw,30px);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.ph .role{color:var(--brand);font-weight:700;font-size:14.5px;margin-top:4px}
+.ph-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.ph-grid div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.ph-grid span{display:block;font-size:12.5px;color:var(--soft);font-weight:600;margin-bottom:3px}
+.ph-grid b{font-size:15px;font-weight:700}
+@media (max-width:760px){.ph{grid-template-columns:1fr;gap:22px;padding:22px}.ph-grid{grid-template-columns:1fr}.ph-img img{width:132px;height:132px}}
+</style>
+<section class="sec" id="pharmacist">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="kick">Pharmacist</div><h2>Registered pharmacist in charge</h2></div>
+      <p class="sub">Named on both drug licences as the qualified person in charge of the store.</p>
+    </div>
+    <div class="panel ph">
+      <div class="ph-img">
+        <img src="data:image/jpeg;base64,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" alt="Mrs. Varsha Singh, registered pharmacist">
+        <span class="chk" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+      </div>
+      <div>
+        <h3>Mrs. Varsha Singh</h3>
+        <div class="role">Registered Pharmacist, B. Pharma</div>
+        <div class="ph-grid">
+          <div><span>UP Pharmacy Council reg. no.</span><b class="mono">REG/181022/0040081</b></div>
+          <div><span>Registration valid till</span><b>31 Dec 2028</b></div>
+          <div><span>Qualification</span><b>B. Pharma</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+.seg{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px}
+.seg::-webkit-scrollbar{display:none}
+.seg button{flex:none;font:inherit;font-size:14px;font-weight:600;color:var(--soft);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 15px;cursor:pointer;min-height:40px}
+.seg button:hover{color:var(--ink)}
+.seg button.on{background:var(--deep);border-color:var(--deep);color:#fff}
+.seg button i{font-style:normal;opacity:.6;margin-left:4px;font-weight:500}
+.srch{position:relative;flex:1 1 260px;max-width:340px}
+.srch svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--faint);pointer-events:none}
+.srch input{width:100%;font:inherit;font-size:16px;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:11px 14px 11px 42px;color:var(--ink);min-height:46px}
+.srch input:focus,select:focus,.seg button:focus-visible,.pg button:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.mt{width:100%;border-collapse:collapse;font-size:15.5px}
+.mt th{text-align:left;font-size:12.5px;font-weight:700;color:var(--soft);padding:12px 20px;background:#fafcfb;border-bottom:1px solid var(--line)}
+.mt td{padding:14px 20px;border-bottom:1px solid var(--line);vertical-align:middle}
+.mt tbody tr{transition:background .15s}
+.mt tbody tr:hover{background:#f7fbf9}
+.mt td.n{color:var(--faint);font-size:13.5px;width:56px;font-variant-numeric:tabular-nums}
+.mt td.nm{font-weight:600}
+.ft{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:3px 9px;white-space:nowrap}
+.ft.Tab{background:#e7f3ee;color:#0f6b55}.ft.Cap{background:#e8effb;color:#2954a3}.ft.Syp{background:#fdf1e4;color:#a5580f}.ft.Inj{background:#fbe9ee;color:#a72d52}.ft.Sachet{background:#f1ecfa;color:#6342a6}
+.r{text-align:right!important;white-space:nowrap}
+.mt td.r{font-weight:700;font-variant-numeric:tabular-nums}
+.pg{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 20px;font-size:14px;color:var(--soft)}
+.pg select{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 8px;margin-left:6px}
+.pg .btns{display:flex;gap:8px}
+.pg button{font:inherit;font-size:14px;font-weight:700;color:var(--deep);background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 16px;cursor:pointer;min-height:42px}
+.pg button:hover:not(:disabled){border-color:var(--deep)}
+.pg button:disabled{opacity:.4;cursor:default}
+.empty{padding:44px 20px;text-align:center;color:var(--soft)}
+.disc{font-size:13px;color:var(--faint);margin-top:14px}
+@media (max-width:600px){.mt th:nth-child(1),.mt td.n{display:none}.mt th,.mt td{padding:13px 16px}.srch{max-width:none}.mt{font-size:15px}.nmw{display:flex;flex-direction:column;gap:5px;align-items:flex-start}.mt th:nth-child(3),.mt td.fc{display:none}}
+@media (min-width:601px){.nmw .ft{display:none}}
+</style>
+<section class="sec" id="medicines">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="kick">Medicines</div><h2>Medicine details</h2></div>
+      <p class="sub" id="medSub">Search by name or filter by form.</p>
+    </div>
+    <div class="panel" style="overflow:hidden">
+      <div class="tools">
+        <div class="seg" role="group" aria-label="Filter by form" id="seg"></div>
+        <label class="srch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="q" placeholder="Search medicine" aria-label="Search medicine" autocomplete="off"></label>
+      </div>
+      <table class="mt">
+        <thead><tr><th>#</th><th>Item name</th><th>Form</th><th class="r">Price</th></tr></thead>
         <tbody id="tb"></tbody>
       </table>
       <div class="empty" id="empty" hidden>No medicine matches your search.</div>
-    </div>
-    <div class="pager">
-      <span id="info"></span>
-      <div style="display:flex;gap:8px">
-        <button id="prev">Previous</button>
-        <button id="next">Next</button>
+      <div class="pg">
+        <label>Show<select id="per"><option value="25">25</option><option value="50" selected>50</option><option value="100">100</option><option value="all">All</option></select></label>
+        <span id="info"></span>
+        <div class="btns"><button id="prev">Previous</button><button id="next">Next</button></div>
       </div>
     </div>
-  </section>
-</main>
+    <p class="disc">Prices are indicative and may change. Prescription medicines are dispensed only against a valid prescription.</p>
+  </div>
+</section>
 
+<style>
+footer{background:var(--deep);color:rgba(255,255,255,.7);margin-top:80px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:32px;padding-top:48px;padding-bottom:36px}
+footer h4{color:#fff;font-size:14px;font-weight:700;margin-bottom:10px}
+footer .mark{margin-bottom:12px}
+footer p{line-height:1.65}
+footer .mono{font-size:13px;color:rgba(255,255,255,.82)}
+.copy{border-top:1px solid rgba(255,255,255,.1);padding:18px 20px;text-align:center;font-size:13px;color:rgba(255,255,255,.5)}
+@media (max-width:760px){footer .wrap{grid-template-columns:1fr;gap:24px}}
+</style>
 <footer>
-  <b>Nishtha Pharma</b> • Ground Floor, Nishtha Hospital, Civil Lines, Unnao, Uttar Pradesh – 209801<br>
-  Drug Licence: RLF20UP2025026261 / RLF21UP2025026199
+  <div class="wrap">
+    <div>
+      <a class="mark" href="#top"><span class="cross" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z" fill="#0b2e27"/></svg></span>Nishtha Pharma</a>
+      <p>Ground Floor, Nishtha Hospital, Moh. Civil Lines, Unnao, Uttar Pradesh 209801</p>
+      <p id="footPhone" hidden></p>
+    </div>
+    <div>
+      <h4>Drug licences</h4>
+      <p class="mono">Form 20: RLF20UP2025026261<br>Form 21: RLF21UP2025026199</p>
+    </div>
+    <div>
+      <h4>Pharmacist</h4>
+      <p>Mrs. Varsha Singh, B. Pharma<br><span class="mono">REG/181022/0040081</span></p>
+    </div>
+  </div>
+  <div class="copy">© <span id="yr">2026</span> Nishtha Pharma, Unnao</div>
 </footer>
 
 <script>
-// Set the store's phone number here (10 digits). Leave empty to hide the call buttons.
+{
+// Set the store's phone number here (10 digits). Leave empty to hide call buttons.
 const PHONE = "";
 
+const $ = id => document.getElementById(id);
 if (PHONE) {
-  const top = document.getElementById('callTop');
-  top.href = 'tel:+91' + PHONE; top.querySelector('span').textContent = PHONE; top.hidden = false;
-  const r = document.getElementById('callRow');
-  r.href = 'tel:+91' + PHONE; r.textContent = PHONE;
-  document.getElementById('contactRow').hidden = false;
+  const t = $('callTop'); t.href = 'tel:+91' + PHONE; t.querySelector('span').textContent = PHONE; t.hidden = false;
+  const r = $('callRow'); r.href = 'tel:+91' + PHONE; r.textContent = '+91 ' + PHONE; $('contactRow').hidden = false;
+  const f = $('footPhone'); f.textContent = 'Phone: +91 ' + PHONE; f.hidden = false;
 }
+$('yr').textContent = new Date().getFullYear();
 
 const MEDS = [
  ["Tab","Apex Fen",148.57],["Tab","Mecgla",107],["Tab","Livogenext",165.98],["Cap","EPS Plus",120],
@@ -231,20 +317,26 @@ const MEDS = [
  ["Cap","Shelcal 30",265.20],["Cap","Mom Pride",136],["Tab","Chymoxi Forte",160],["Tab","Fintora MF",321]
 ].map((m,i)=>({id:i+1,form:m[0],name:m[1],price:m[2]}));
 
-const FORMS = {Tab:"Tablet",Cap:"Capsule",Syp:"Syrup",Sachet:"Sachet",Inj:"Injection"};
+const FORMS = {Tab:"Tablet",Cap:"Capsule",Syp:"Syrup",Inj:"Injection",Sachet:"Sachet"};
+const PLUR = {All:"All",Tab:"Tablets",Cap:"Capsules",Syp:"Syrups",Inj:"Injections",Sachet:"Sachets"};
 const st = {q:"",form:"All",per:50,page:1};
-const $ = id => document.getElementById(id);
-$('countTxt').textContent = MEDS.length + " items";
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = n => "₹" + n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
 
-const chips = $('chips');
-["All","Tab","Cap","Syp","Inj","Sachet"].forEach(f=>{
-  const b=document.createElement('button');b.className='chip'+(f==='All'?' on':'');b.type='button';
-  b.textContent = f==='All'?'All':FORMS[f]+'s';
-  b.onclick=()=>{st.form=f;st.page=1;[...chips.children].forEach(c=>c.classList.toggle('on',c===b));render();};
-  chips.appendChild(b);
+$('countBig').textContent = MEDS.length;
+$('medSub').textContent = MEDS.length + " items listed. Search by name or filter by form.";
+
+const seg = $('seg');
+seg.innerHTML = Object.keys(PLUR).map(f=>{
+  const c = f==='All' ? MEDS.length : MEDS.filter(m=>m.form===f).length;
+  return `<button type="button" data-f="${f}" class="${f==='All'?'on':''}">${PLUR[f]}<i>${c}</i></button>`;
+}).join('');
+seg.addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b) return;
+  st.form=b.dataset.f; st.page=1;
+  seg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  render();
 });
-
-const fmt = n => "₹ " + n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
 
 function render(){
   const q = st.q.trim().toLowerCase();
@@ -253,16 +345,18 @@ function render(){
   const pages = Math.max(1, Math.ceil(list.length/per));
   st.page = Math.min(st.page, pages);
   const start = (st.page-1)*per, slice = list.slice(start, start+per);
-  $('tb').innerHTML = slice.map((m,i)=>`<tr><td class="n">${start+i+1}</td><td>${m.form.toUpperCase()} ${m.name.toUpperCase()}</td><td class="f">${FORMS[m.form]}</td><td class="r">${fmt(m.price)}</td></tr>`).join('');
+  $('tb').innerHTML = slice.map((m,i)=>`<tr><td class="n">${start+i+1}</td><td class="nm"><div class="nmw">${esc(m.name)}<span class="ft ${m.form}">${FORMS[m.form]}</span></div></td><td class="fc"><span class="ft ${m.form}">${FORMS[m.form]}</span></td><td class="r">${fmt(m.price)}</td></tr>`).join('');
   $('empty').hidden = list.length>0;
-  $('info').textContent = list.length ? `Showing ${start+1}–${start+slice.length} of ${list.length} items` : 'Showing 0 items';
+  $('info').textContent = list.length ? `${start+1}–${start+slice.length} of ${list.length}` : '0 items';
   $('prev').disabled = st.page<=1; $('next').disabled = st.page>=pages;
 }
 $('q').addEventListener('input',e=>{st.q=e.target.value;st.page=1;render();});
 $('per').addEventListener('change',e=>{st.per=e.target.value==='all'?'all':+e.target.value;st.page=1;render();});
-$('prev').onclick=()=>{st.page--;render();};
-$('next').onclick=()=>{st.page++;render();};
+const jump=()=>document.getElementById('medicines').scrollIntoView({block:'start'});
+$('prev').addEventListener('click',()=>{st.page--;render();jump();});
+$('next').addEventListener('click',()=>{st.page++;render();jump();});
 render();
+}
 </script>
 </body>
 </html>
