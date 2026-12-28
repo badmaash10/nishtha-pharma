@@ -90,7 +90,7 @@ a{color:inherit}
       <div class="facts">
         <div><b>2030</b><span>Licence valid till</span></div>
         <div><b>B. Pharma</b><span>Pharmacist in charge</span></div>
-        <div><b id="countBig">89</b><span>Medicines listed</span></div>
+        <div><b id="countBig">97</b><span>Medicines listed</span></div>
       </div>
       <div class="cta">
         <a class="btn p" href="#medicines">Browse medicines</a>
@@ -209,7 +209,7 @@ h2{font-size:clamp(28px,4vw,38px);line-height:1.1;font-weight:800;letter-spacing
 .mt td.n{color:var(--faint);font-size:13.5px;width:56px;font-variant-numeric:tabular-nums}
 .mt td.nm{font-weight:600}
 .ft{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:3px 9px;white-space:nowrap}
-.ft.Tab{background:#e7f3ee;color:#0f6b55}.ft.Cap{background:#e8effb;color:#2954a3}.ft.Syp{background:#fdf1e4;color:#a5580f}.ft.Inj{background:#fbe9ee;color:#a72d52}.ft.Sachet{background:#f1ecfa;color:#6342a6}
+.ft.Tab{background:#e7f3ee;color:#0f6b55}.ft.Cap{background:#e8effb;color:#2954a3}.ft.Syp{background:#fdf1e4;color:#a5580f}.ft.Inj{background:#fbe9ee;color:#a72d52}.ft.Sachet{background:#f1ecfa;color:#6342a6}.ft.Powder{background:#e6f4f7;color:#1c6475}.ft.Other{background:#eef1f0;color:#4c5f59}.mrp{display:block;font-size:11.5px;font-weight:600;color:var(--soft)}
 .r{text-align:right!important;white-space:nowrap}
 .mt td.r{font-weight:700;font-variant-numeric:tabular-nums}
 .pg{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 20px;font-size:14px;color:var(--soft)}
@@ -295,8 +295,8 @@ const MEDS = [
  ["Tab","Apex Fen",148.57],["Tab","Mecgla",107],["Tab","Livogenext",165.98],["Cap","EPS Plus",120],
  ["Tab","Tricium XT",136.97],["Tab","Montewell",76.33],["Tab","Letzop 2.5",78],["Tab","O Refix-O",152],
  ["Cap","Aminolyc",132],["Cap","Hetero Dox LB",76.30],["Tab","Nephrowell",49.53],["Tab","Amino 9L",251],
- ["Tab","Ercavidal 100mg",130],["Tab","Nitrofo Aim",73.92],["Tab","MP IBL",384.76],["Tab","Actibile",195],
- ["Cap","Esparo-L",166],["Tab","Crest 10",300],["Tab","Chew XT",241.70],["Tab","Nufer Bliss",186],
+ ["Tab","Ercavidal 100mg",130],["Tab","Nitrofo Aim",73.92],["Tab","MP IBL",505,1],["Tab","Actibile",195],
+ ["Cap","Esparo-L",166],["Tab","Gest 10",618.75,1],["Tab","Chew XT",241.70],["Tab","Nufer Bliss",186],
  ["Tab","Faroce 200mg",820],["Tab","Folineo XT",140.95],["Cap","Lyco Gold",120],["Tab","Doxystem ER",235.72],
  ["Tab","Nurace NCR",92],["Tab","Oratic Forte",270],["Tab","Wel Q10",210],["Tab","Wel Cap 0.5",270],
  ["Tab","Benifol Max",321],["Tab","Alber K27",324.57],["Tab","Zecal XT",307.98],["Tab","Hepaneed",54.86],
@@ -306,19 +306,22 @@ const MEDS = [
  ["Syp","Digebest",75],["Syp","Cypromac",120],["Syp","Polygain Gel",199],["Syp","Ferralley XT",166.96],
  ["Syp","Meruvit Gold",160],["Syp","Cycloset",278],
  ["Sachet","Argibit",41.91],["Sachet","Argilin",32.40],["Sachet","Amineg",55.50],["Sachet","Robus N",32],["Sachet","Urikind KM",31],
- ["Inj","Xone 1gm",30],["Inj","Xone 1.5gm",48.50],["Inj","Dexona",6.50],["Inj","PCM 100ml",65],
- ["Inj","Amikacin 500",21.50],["Inj","Diclofenac",3.25],["Inj","Neomit",6.75],["Inj","Clot XL",46],
- ["Inj","Pan 40",12.50],["Inj","PST 4.5",76.19],["Inj","Sodium Bicarbonate",26],["Inj","Amphy",180],
+ ["Inj","Xone 1gm",30],["Inj","Xone 1.5gm",48.50],["Inj","Dexona",6.50],["Inj","Paracetamol 100ml",578.77,1],
+ ["Inj","Amikacin 500",116.49,1],["Inj","Diclofenac",3.25],["Inj","Neomit",6.75],["Inj","Clot XL",46],
+ ["Inj","Pan 40",12.50],["Inj","Piritaz 4.5",419,1],["Inj","Sodium Bicarbonate",26],["Inj","Amphy",180],
  ["Inj","Perinorm",23.10],["Inj","I 30",1150],["Inj","Meropet 1gm",180],["Inj","Vitamin K",60],
  ["Tab","Relibion",140.95],["Tab","Acofin SP",82.14],["Cap","Paraclox",832],["Cap","Rabalik DSR",74],
  ["Tab","Exohale",87],["Tab","Technosera-P",20],["Tab","Wekal K2",115],["Cap","Eco All Gold",109],
  ["Cap","Tripovit",186],["Tab","Tillo",115],["Tab","Superova Active",554],["Cap","Microbox LB",73.90],
  ["Tab","Cayhi Rose",237],["Tab","Shelcal-M",135],["Tab","Caridoy",246.43],["Tab","Meftal Spas",48.38],
- ["Cap","Shelcal 30",265.20],["Cap","Mom Pride",136],["Tab","Chymoxi Forte",160],["Tab","Fintora MF",321]
-].map((m,i)=>({id:i+1,form:m[0],name:m[1],price:m[2]}));
+ ["Cap","Shelcal 30",265.20],["Cap","Mom Pride",136],["Tab","Chymoxi Forte",160],["Tab","Fintora MF",321],
+ // Added 28 Dec 2026 from the store's 21-28 Dec list. A trailing 1 means the price is the MRP.
+ ["Other","Galactosure",394,1],["Syp","Pulmocare",121,1],["Inj","Amphy 1500",246,1],["Powder","Fultos",440,1],
+ ["Cap","Snec 30",442,1],["Tab","Folik",15.84,1],["Cap","Esprol",218,1],["Powder","Milk Powder Infa Gold",276,1]
+].map((m,i)=>({id:i+1,form:m[0],name:m[1],price:m[2],mrp:!!m[3]}));
 
-const FORMS = {Tab:"Tablet",Cap:"Capsule",Syp:"Syrup",Inj:"Injection",Sachet:"Sachet"};
-const PLUR = {All:"All",Tab:"Tablets",Cap:"Capsules",Syp:"Syrups",Inj:"Injections",Sachet:"Sachets"};
+const FORMS = {Tab:"Tablet",Cap:"Capsule",Syp:"Syrup",Inj:"Injection",Sachet:"Sachet",Powder:"Powder",Other:"Other"};
+const PLUR = {All:"All",Tab:"Tablets",Cap:"Capsules",Syp:"Syrups",Inj:"Injections",Sachet:"Sachets",Powder:"Powders",Other:"Other"};
 const st = {q:"",form:"All",per:50,page:1};
 const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt = n => "₹" + n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
@@ -345,7 +348,7 @@ function render(){
   const pages = Math.max(1, Math.ceil(list.length/per));
   st.page = Math.min(st.page, pages);
   const start = (st.page-1)*per, slice = list.slice(start, start+per);
-  $('tb').innerHTML = slice.map((m,i)=>`<tr><td class="n">${start+i+1}</td><td class="nm"><div class="nmw">${esc(m.name)}<span class="ft ${m.form}">${FORMS[m.form]}</span></div></td><td class="fc"><span class="ft ${m.form}">${FORMS[m.form]}</span></td><td class="r">${fmt(m.price)}</td></tr>`).join('');
+  $('tb').innerHTML = slice.map((m,i)=>`<tr><td class="n">${start+i+1}</td><td class="nm"><div class="nmw">${esc(m.name)}<span class="ft ${m.form}">${FORMS[m.form]}</span></div></td><td class="fc"><span class="ft ${m.form}">${FORMS[m.form]}</span></td><td class="r">${fmt(m.price)}${m.mrp?'<span class="mrp">MRP</span>':""}</td></tr>`).join('');
   $('empty').hidden = list.length>0;
   $('info').textContent = list.length ? `${start+1}–${start+slice.length} of ${list.length}` : '0 items';
   $('prev').disabled = st.page<=1; $('next').disabled = st.page>=pages;
